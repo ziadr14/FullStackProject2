@@ -1,0 +1,10 @@
+{
+  "ExpandedNodes": [
+    "",
+    "\\Cars.API",
+    "\\Cars.API\\Cars.DAL",
+    "\\Cars.API\\Cars.DAL\\Data"
+  ],
+  "SelectedNode": "\\Cars.API\\Cars.DAL\\Data\\AppDbContext.cs",
+  "PreviewInSolutionExplorer": false
+}
