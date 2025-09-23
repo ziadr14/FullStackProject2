@@ -1,13 +1,13 @@
 {
   "Version": 1,
-  "WorkspaceRootPath": "C:\\Users\\ziadr\\Desktop\\Car Dealership Project\\Backend\\Cars.API\\",
+  "WorkspaceRootPath": "C:\\Users\\ziadr\\Desktop\\Car Dealership Project\\FullStack\\Backend\\Cars.API\\",
   "Documents": [
     {
-      "AbsoluteMoniker": "D:0:0:{232567E9-A108-4B43-B1F3-0380B1D54EB7}|Cars.DAL\\Cars.DAL.csproj|c:\\users\\ziadr\\desktop\\car dealership project\\backend\\cars.api\\cars.dal\\models\\car.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "AbsoluteMoniker": "D:0:0:{232567E9-A108-4B43-B1F3-0380B1D54EB7}|Cars.DAL\\Cars.DAL.csproj|c:\\users\\ziadr\\desktop\\car dealership project\\fullstack\\backend\\cars.api\\cars.dal\\models\\car.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{232567E9-A108-4B43-B1F3-0380B1D54EB7}|Cars.DAL\\Cars.DAL.csproj|solutionrelative:cars.dal\\models\\car.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{232567E9-A108-4B43-B1F3-0380B1D54EB7}|Cars.DAL\\Cars.DAL.csproj|c:\\users\\ziadr\\desktop\\car dealership project\\backend\\cars.api\\cars.dal\\data\\appdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "AbsoluteMoniker": "D:0:0:{232567E9-A108-4B43-B1F3-0380B1D54EB7}|Cars.DAL\\Cars.DAL.csproj|c:\\users\\ziadr\\desktop\\car dealership project\\fullstack\\backend\\cars.api\\cars.dal\\data\\appdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{232567E9-A108-4B43-B1F3-0380B1D54EB7}|Cars.DAL\\Cars.DAL.csproj|solutionrelative:cars.dal\\data\\appdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     }
   ],
@@ -24,9 +24,9 @@
               "$type": "Document",
               "DocumentIndex": 1,
               "Title": "AppDbContext.cs",
-              "DocumentMoniker": "C:\\Users\\ziadr\\Desktop\\Car Dealership Project\\Backend\\Cars.API\\Cars.DAL\\Data\\AppDbContext.cs",
+              "DocumentMoniker": "C:\\Users\\ziadr\\Desktop\\Car Dealership Project\\FullStack\\Backend\\Cars.API\\Cars.DAL\\Data\\AppDbContext.cs",
               "RelativeDocumentMoniker": "Cars.DAL\\Data\\AppDbContext.cs",
-              "ToolTip": "C:\\Users\\ziadr\\Desktop\\Car Dealership Project\\Backend\\Cars.API\\Cars.DAL\\Data\\AppDbContext.cs",
+              "ToolTip": "C:\\Users\\ziadr\\Desktop\\Car Dealership Project\\FullStack\\Backend\\Cars.API\\Cars.DAL\\Data\\AppDbContext.cs",
               "RelativeToolTip": "Cars.DAL\\Data\\AppDbContext.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAABcAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
@@ -36,9 +36,9 @@
               "$type": "Document",
               "DocumentIndex": 0,
               "Title": "Car.cs",
-              "DocumentMoniker": "C:\\Users\\ziadr\\Desktop\\Car Dealership Project\\Backend\\Cars.API\\Cars.DAL\\Models\\Car.cs",
+              "DocumentMoniker": "C:\\Users\\ziadr\\Desktop\\Car Dealership Project\\FullStack\\Backend\\Cars.API\\Cars.DAL\\Models\\Car.cs",
               "RelativeDocumentMoniker": "Cars.DAL\\Models\\Car.cs",
-              "ToolTip": "C:\\Users\\ziadr\\Desktop\\Car Dealership Project\\Backend\\Cars.API\\Cars.DAL\\Models\\Car.cs",
+              "ToolTip": "C:\\Users\\ziadr\\Desktop\\Car Dealership Project\\FullStack\\Backend\\Cars.API\\Cars.DAL\\Models\\Car.cs",
               "RelativeToolTip": "Cars.DAL\\Models\\Car.cs",
               "ViewState": "AgIAAAYAAAAAAAAAAAAAAAoAAAAjAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",

@@ -1,8 +1,8 @@
 {
   "version": 2,
-  "dgSpecHash": "9q17JbG/nMw=",
+  "dgSpecHash": "n6yc0YSD134=",
   "success": true,
-  "projectFilePath": "C:\\Users\\ziadr\\Desktop\\Car Dealership Project\\Backend\\Cars.API\\Cars.DAL\\Cars.DAL.csproj",
+  "projectFilePath": "C:\\Users\\ziadr\\Desktop\\Car Dealership Project\\FullStack\\Backend\\Cars.API\\Cars.DAL\\Cars.DAL.csproj",
   "expectedPackageFiles": [
     "C:\\Users\\ziadr\\.nuget\\packages\\automapper\\12.0.1\\automapper.12.0.1.nupkg.sha512",
     "C:\\Users\\ziadr\\.nuget\\packages\\automapper.extensions.microsoft.dependencyinjection\\12.0.1\\automapper.extensions.microsoft.dependencyinjection.12.0.1.nupkg.sha512",
