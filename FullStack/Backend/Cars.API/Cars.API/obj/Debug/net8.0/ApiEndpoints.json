@@ -1,5 +1,37 @@
 [
   {
+    "ContainingType": "Cars.API.Controllers.AuthControllers",
+    "Method": "Login",
+    "RelativePath": "api/AuthControllers/Login",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "userDto",
+        "Type": "Cars.BLL.DTOs.LoginDto",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "Cars.API.Controllers.AuthControllers",
+    "Method": "Register",
+    "RelativePath": "api/AuthControllers/Register",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "userDto",
+        "Type": "Cars.BLL.DTOs.RegisterDto",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
     "ContainingType": "Cars.API.Controllers.BrandsController",
     "Method": "GetAll",
     "RelativePath": "api/Brands",

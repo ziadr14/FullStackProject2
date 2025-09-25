@@ -1,11 +1,13 @@
 ﻿using Cars.BLL.DTOs;
 using Cars.BLL.Interface;
+using Microsoft.AspNetCore.Authorization;
 using Microsoft.AspNetCore.Mvc;
 
 namespace Cars.API.Controllers
 {
     [Route("api/[controller]")]
     [ApiController]
+
     public class CarsController : ControllerBase
     {
         private readonly ICarService _carService;
@@ -38,6 +40,8 @@ namespace Cars.API.Controllers
         }
 
         [HttpPost]
+        [Authorize(Roles = "Admin")]
+
         public async Task<ActionResult<CarDto>> Create([FromBody] CarCreateDto carDto)
         {
             var car = await _carService.AddCarAsync(carDto);
@@ -56,6 +60,8 @@ namespace Cars.API.Controllers
         }
 
         [HttpDelete("{id}")]
+        [Authorize(Roles = "Admin")]
+
         public async Task<ActionResult<CarDto>> Delete(int id)
         {
             var deleted = await _carService.DeleteCarAsync(id);

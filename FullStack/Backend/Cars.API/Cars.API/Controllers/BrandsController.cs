@@ -16,6 +16,7 @@ namespace Cars.API.Controllers
         }
 
         [HttpGet]
+
         public async Task<IActionResult> GetAll()
         {
             var brands = await _brandService.GetAllAsync();

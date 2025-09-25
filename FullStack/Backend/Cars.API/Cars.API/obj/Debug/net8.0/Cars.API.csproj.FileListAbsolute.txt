@@ -530,3 +530,5 @@ C:\Users\ziadr\Desktop\Car Dealership Project\FullStack\Backend\Cars.API\Cars.AP
 C:\Users\ziadr\Desktop\Car Dealership Project\FullStack\Backend\Cars.API\Cars.API\obj\Debug\net8.0\Cars.API.pdb
 C:\Users\ziadr\Desktop\Car Dealership Project\FullStack\Backend\Cars.API\Cars.API\obj\Debug\net8.0\Cars.API.genruntimeconfig.cache
 C:\Users\ziadr\Desktop\Car Dealership Project\FullStack\Backend\Cars.API\Cars.API\obj\Debug\net8.0\ref\Cars.API.dll
+C:\Users\ziadr\Desktop\Car Dealership Project\FullStack\Backend\Cars.API\Cars.API\bin\Debug\net8.0\Microsoft.AspNetCore.Authentication.JwtBearer.dll
+C:\Users\ziadr\Desktop\Car Dealership Project\FullStack\Backend\Cars.API\Cars.API\bin\Debug\net8.0\Microsoft.AspNetCore.Identity.EntityFrameworkCore.dll

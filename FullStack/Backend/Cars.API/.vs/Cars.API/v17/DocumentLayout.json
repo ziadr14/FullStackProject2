@@ -3,12 +3,72 @@
   "WorkspaceRootPath": "C:\\Users\\ziadr\\Desktop\\Car Dealership Project\\FullStack\\Backend\\Cars.API\\",
   "Documents": [
     {
-      "AbsoluteMoniker": "D:0:0:{232567E9-A108-4B43-B1F3-0380B1D54EB7}|Cars.DAL\\Cars.DAL.csproj|c:\\users\\ziadr\\desktop\\car dealership project\\fullstack\\backend\\cars.api\\cars.dal\\models\\car.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{232567E9-A108-4B43-B1F3-0380B1D54EB7}|Cars.DAL\\Cars.DAL.csproj|solutionrelative:cars.dal\\models\\car.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{232567E9-A108-4B43-B1F3-0380B1D54EB7}|Cars.DAL\\Cars.DAL.csproj|c:\\users\\ziadr\\desktop\\car dealership project\\fullstack\\backend\\cars.api\\cars.dal\\models\\appuser.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{232567E9-A108-4B43-B1F3-0380B1D54EB7}|Cars.DAL\\Cars.DAL.csproj|solutionrelative:cars.dal\\models\\appuser.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{232567E9-A108-4B43-B1F3-0380B1D54EB7}|Cars.DAL\\Cars.DAL.csproj|c:\\users\\ziadr\\desktop\\car dealership project\\fullstack\\backend\\cars.api\\cars.dal\\data\\appdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{232567E9-A108-4B43-B1F3-0380B1D54EB7}|Cars.DAL\\Cars.DAL.csproj|solutionrelative:cars.dal\\data\\appdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AA7B194A-15B1-44BB-B36B-DDC49274C5E5}|Cars.BLL\\Cars.BLL.csproj|c:\\users\\ziadr\\desktop\\car dealership project\\fullstack\\backend\\cars.api\\cars.bll\\service\\authservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AA7B194A-15B1-44BB-B36B-DDC49274C5E5}|Cars.BLL\\Cars.BLL.csproj|solutionrelative:cars.bll\\service\\authservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AA7B194A-15B1-44BB-B36B-DDC49274C5E5}|Cars.BLL\\Cars.BLL.csproj|c:\\users\\ziadr\\desktop\\car dealership project\\fullstack\\backend\\cars.api\\cars.bll\\cars.bll.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{AA7B194A-15B1-44BB-B36B-DDC49274C5E5}|Cars.BLL\\Cars.BLL.csproj|solutionrelative:cars.bll\\cars.bll.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{24324FCA-20B6-4C6C-8B49-44FE5ABB78C4}|Cars.API\\Cars.API.csproj|c:\\users\\ziadr\\desktop\\car dealership project\\fullstack\\backend\\cars.api\\cars.api\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{24324FCA-20B6-4C6C-8B49-44FE5ABB78C4}|Cars.API\\Cars.API.csproj|solutionrelative:cars.api\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{24324FCA-20B6-4C6C-8B49-44FE5ABB78C4}|Cars.API\\Cars.API.csproj|c:\\users\\ziadr\\desktop\\car dealership project\\fullstack\\backend\\cars.api\\cars.api\\controllers\\orderscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{24324FCA-20B6-4C6C-8B49-44FE5ABB78C4}|Cars.API\\Cars.API.csproj|solutionrelative:cars.api\\controllers\\orderscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{24324FCA-20B6-4C6C-8B49-44FE5ABB78C4}|Cars.API\\Cars.API.csproj|c:\\users\\ziadr\\desktop\\car dealership project\\fullstack\\backend\\cars.api\\cars.api\\controllers\\carscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{24324FCA-20B6-4C6C-8B49-44FE5ABB78C4}|Cars.API\\Cars.API.csproj|solutionrelative:cars.api\\controllers\\carscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{24324FCA-20B6-4C6C-8B49-44FE5ABB78C4}|Cars.API\\Cars.API.csproj|c:\\users\\ziadr\\desktop\\car dealership project\\fullstack\\backend\\cars.api\\cars.api\\controllers\\brandscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{24324FCA-20B6-4C6C-8B49-44FE5ABB78C4}|Cars.API\\Cars.API.csproj|solutionrelative:cars.api\\controllers\\brandscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{24324FCA-20B6-4C6C-8B49-44FE5ABB78C4}|Cars.API\\Cars.API.csproj|c:\\users\\ziadr\\desktop\\car dealership project\\fullstack\\backend\\cars.api\\cars.api\\controllers\\authcontrollers.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{24324FCA-20B6-4C6C-8B49-44FE5ABB78C4}|Cars.API\\Cars.API.csproj|solutionrelative:cars.api\\controllers\\authcontrollers.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{24324FCA-20B6-4C6C-8B49-44FE5ABB78C4}|Cars.API\\Cars.API.csproj|c:\\users\\ziadr\\desktop\\car dealership project\\fullstack\\backend\\cars.api\\cars.api\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{24324FCA-20B6-4C6C-8B49-44FE5ABB78C4}|Cars.API\\Cars.API.csproj|solutionrelative:cars.api\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AA7B194A-15B1-44BB-B36B-DDC49274C5E5}|Cars.BLL\\Cars.BLL.csproj|c:\\users\\ziadr\\desktop\\car dealership project\\fullstack\\backend\\cars.api\\cars.bll\\interface\\iauthservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AA7B194A-15B1-44BB-B36B-DDC49274C5E5}|Cars.BLL\\Cars.BLL.csproj|solutionrelative:cars.bll\\interface\\iauthservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AA7B194A-15B1-44BB-B36B-DDC49274C5E5}|Cars.BLL\\Cars.BLL.csproj|c:\\users\\ziadr\\desktop\\car dealership project\\fullstack\\backend\\cars.api\\cars.bll\\dtos\\authresponsedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AA7B194A-15B1-44BB-B36B-DDC49274C5E5}|Cars.BLL\\Cars.BLL.csproj|solutionrelative:cars.bll\\dtos\\authresponsedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AA7B194A-15B1-44BB-B36B-DDC49274C5E5}|Cars.BLL\\Cars.BLL.csproj|c:\\users\\ziadr\\desktop\\car dealership project\\fullstack\\backend\\cars.api\\cars.bll\\dtos\\registerdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AA7B194A-15B1-44BB-B36B-DDC49274C5E5}|Cars.BLL\\Cars.BLL.csproj|solutionrelative:cars.bll\\dtos\\registerdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AA7B194A-15B1-44BB-B36B-DDC49274C5E5}|Cars.BLL\\Cars.BLL.csproj|c:\\users\\ziadr\\desktop\\car dealership project\\fullstack\\backend\\cars.api\\cars.bll\\dtos\\logindto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AA7B194A-15B1-44BB-B36B-DDC49274C5E5}|Cars.BLL\\Cars.BLL.csproj|solutionrelative:cars.bll\\dtos\\logindto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AA7B194A-15B1-44BB-B36B-DDC49274C5E5}|Cars.BLL\\Cars.BLL.csproj|c:\\users\\ziadr\\desktop\\car dealership project\\fullstack\\backend\\cars.api\\cars.bll\\mappingprofiles\\mapping.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AA7B194A-15B1-44BB-B36B-DDC49274C5E5}|Cars.BLL\\Cars.BLL.csproj|solutionrelative:cars.bll\\mappingprofiles\\mapping.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{232567E9-A108-4B43-B1F3-0380B1D54EB7}|Cars.DAL\\Cars.DAL.csproj|c:\\users\\ziadr\\desktop\\car dealership project\\fullstack\\backend\\cars.api\\cars.dal\\models\\car.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{232567E9-A108-4B43-B1F3-0380B1D54EB7}|Cars.DAL\\Cars.DAL.csproj|solutionrelative:cars.dal\\models\\car.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{232567E9-A108-4B43-B1F3-0380B1D54EB7}|Cars.DAL\\Cars.DAL.csproj|c:\\users\\ziadr\\desktop\\car dealership project\\fullstack\\backend\\cars.api\\cars.dal\\migrations\\20250923143321_auth.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{232567E9-A108-4B43-B1F3-0380B1D54EB7}|Cars.DAL\\Cars.DAL.csproj|solutionrelative:cars.dal\\migrations\\20250923143321_auth.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     }
   ],
   "DocumentGroupContainers": [
@@ -18,8 +78,60 @@
       "DocumentGroups": [
         {
           "DockedWidth": 200,
-          "SelectedChildIndex": 1,
+          "SelectedChildIndex": 5,
           "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Cars.BLL",
+              "DocumentMoniker": "C:\\Users\\ziadr\\Desktop\\Car Dealership Project\\FullStack\\Backend\\Cars.API\\Cars.BLL\\Cars.BLL.csproj",
+              "RelativeDocumentMoniker": "Cars.BLL\\Cars.BLL.csproj",
+              "ToolTip": "C:\\Users\\ziadr\\Desktop\\Car Dealership Project\\FullStack\\Backend\\Cars.API\\Cars.BLL\\Cars.BLL.csproj",
+              "RelativeToolTip": "Cars.BLL\\Cars.BLL.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2025-09-25T19:45:52.074Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "CarsController.cs",
+              "DocumentMoniker": "C:\\Users\\ziadr\\Desktop\\Car Dealership Project\\FullStack\\Backend\\Cars.API\\Cars.API\\Controllers\\CarsController.cs",
+              "RelativeDocumentMoniker": "Cars.API\\Controllers\\CarsController.cs",
+              "ToolTip": "C:\\Users\\ziadr\\Desktop\\Car Dealership Project\\FullStack\\Backend\\Cars.API\\Cars.API\\Controllers\\CarsController.cs",
+              "RelativeToolTip": "Cars.API\\Controllers\\CarsController.cs",
+              "ViewState": "AgIAADMAAAAAAAAAAAAowD8AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-23T14:01:30.164Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "OrdersController.cs",
+              "DocumentMoniker": "C:\\Users\\ziadr\\Desktop\\Car Dealership Project\\FullStack\\Backend\\Cars.API\\Cars.API\\Controllers\\OrdersController.cs",
+              "RelativeDocumentMoniker": "Cars.API\\Controllers\\OrdersController.cs",
+              "ToolTip": "C:\\Users\\ziadr\\Desktop\\Car Dealership Project\\FullStack\\Backend\\Cars.API\\Cars.API\\Controllers\\OrdersController.cs",
+              "RelativeToolTip": "Cars.API\\Controllers\\OrdersController.cs",
+              "ViewState": "AgIAACUAAAAAAAAAAAA5wBUAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-23T14:01:47.459Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "AuthService.cs",
+              "DocumentMoniker": "C:\\Users\\ziadr\\Desktop\\Car Dealership Project\\FullStack\\Backend\\Cars.API\\Cars.BLL\\Service\\AuthService.cs",
+              "RelativeDocumentMoniker": "Cars.BLL\\Service\\AuthService.cs",
+              "ToolTip": "C:\\Users\\ziadr\\Desktop\\Car Dealership Project\\FullStack\\Backend\\Cars.API\\Cars.BLL\\Service\\AuthService.cs",
+              "RelativeToolTip": "Cars.BLL\\Service\\AuthService.cs",
+              "ViewState": "AgIAAEEAAAAAAAAAAAAgwGQAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-23T14:28:26.897Z",
+              "EditorCaption": ""
+            },
             {
               "$type": "Document",
               "DocumentIndex": 1,
@@ -28,22 +140,158 @@
               "RelativeDocumentMoniker": "Cars.DAL\\Data\\AppDbContext.cs",
               "ToolTip": "C:\\Users\\ziadr\\Desktop\\Car Dealership Project\\FullStack\\Backend\\Cars.API\\Cars.DAL\\Data\\AppDbContext.cs",
               "RelativeToolTip": "Cars.DAL\\Data\\AppDbContext.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAABcAAAAAAAAAAAAAAA==",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-09-22T13:53:49.153Z"
+              "WhenOpened": "2025-09-22T13:53:49.153Z",
+              "EditorCaption": ""
             },
             {
               "$type": "Document",
               "DocumentIndex": 0,
+              "Title": "AppUser.cs",
+              "DocumentMoniker": "C:\\Users\\ziadr\\Desktop\\Car Dealership Project\\FullStack\\Backend\\Cars.API\\Cars.DAL\\Models\\AppUser.cs",
+              "RelativeDocumentMoniker": "Cars.DAL\\Models\\AppUser.cs",
+              "ToolTip": "C:\\Users\\ziadr\\Desktop\\Car Dealership Project\\FullStack\\Backend\\Cars.API\\Cars.DAL\\Models\\AppUser.cs",
+              "RelativeToolTip": "Cars.DAL\\Models\\AppUser.cs",
+              "ViewState": "AgIAAA0AAAAAAAAAAAAQwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-23T14:13:53.474Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "BrandsController.cs",
+              "DocumentMoniker": "C:\\Users\\ziadr\\Desktop\\Car Dealership Project\\FullStack\\Backend\\Cars.API\\Cars.API\\Controllers\\BrandsController.cs",
+              "RelativeDocumentMoniker": "Cars.API\\Controllers\\BrandsController.cs",
+              "ToolTip": "C:\\Users\\ziadr\\Desktop\\Car Dealership Project\\FullStack\\Backend\\Cars.API\\Cars.API\\Controllers\\BrandsController.cs",
+              "RelativeToolTip": "Cars.API\\Controllers\\BrandsController.cs",
+              "ViewState": "AgIAACUAAAAAAAAAAAAkwBIAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-25T18:22:53.385Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "AuthControllers.cs",
+              "DocumentMoniker": "C:\\Users\\ziadr\\Desktop\\Car Dealership Project\\FullStack\\Backend\\Cars.API\\Cars.API\\Controllers\\AuthControllers.cs",
+              "RelativeDocumentMoniker": "Cars.API\\Controllers\\AuthControllers.cs",
+              "ToolTip": "C:\\Users\\ziadr\\Desktop\\Car Dealership Project\\FullStack\\Backend\\Cars.API\\Cars.API\\Controllers\\AuthControllers.cs",
+              "RelativeToolTip": "Cars.API\\Controllers\\AuthControllers.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAC8AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-23T14:31:11.604Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "AuthResponseDto.cs",
+              "DocumentMoniker": "C:\\Users\\ziadr\\Desktop\\Car Dealership Project\\FullStack\\Backend\\Cars.API\\Cars.BLL\\DTOs\\AuthResponseDto.cs",
+              "RelativeDocumentMoniker": "Cars.BLL\\DTOs\\AuthResponseDto.cs",
+              "ToolTip": "C:\\Users\\ziadr\\Desktop\\Car Dealership Project\\FullStack\\Backend\\Cars.API\\Cars.BLL\\DTOs\\AuthResponseDto.cs",
+              "RelativeToolTip": "Cars.BLL\\DTOs\\AuthResponseDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAKAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-23T14:27:23.642Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\ziadr\\Desktop\\Car Dealership Project\\FullStack\\Backend\\Cars.API\\Cars.API\\Program.cs",
+              "RelativeDocumentMoniker": "Cars.API\\Program.cs",
+              "ToolTip": "C:\\Users\\ziadr\\Desktop\\Car Dealership Project\\FullStack\\Backend\\Cars.API\\Cars.API\\Program.cs",
+              "RelativeToolTip": "Cars.API\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAGsAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-23T14:00:40.456Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "RegisterDto.cs",
+              "DocumentMoniker": "C:\\Users\\ziadr\\Desktop\\Car Dealership Project\\FullStack\\Backend\\Cars.API\\Cars.BLL\\DTOs\\RegisterDto.cs",
+              "RelativeDocumentMoniker": "Cars.BLL\\DTOs\\RegisterDto.cs",
+              "ToolTip": "C:\\Users\\ziadr\\Desktop\\Car Dealership Project\\FullStack\\Backend\\Cars.API\\Cars.BLL\\DTOs\\RegisterDto.cs",
+              "RelativeToolTip": "Cars.BLL\\DTOs\\RegisterDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-23T14:26:49.091Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "C:\\Users\\ziadr\\Desktop\\Car Dealership Project\\FullStack\\Backend\\Cars.API\\Cars.API\\appsettings.json",
+              "RelativeDocumentMoniker": "Cars.API\\appsettings.json",
+              "ToolTip": "C:\\Users\\ziadr\\Desktop\\Car Dealership Project\\FullStack\\Backend\\Cars.API\\Cars.API\\appsettings.json",
+              "RelativeToolTip": "Cars.API\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAAXAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-09-23T14:08:56.083Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "LoginDto.cs",
+              "DocumentMoniker": "C:\\Users\\ziadr\\Desktop\\Car Dealership Project\\FullStack\\Backend\\Cars.API\\Cars.BLL\\DTOs\\LoginDto.cs",
+              "RelativeDocumentMoniker": "Cars.BLL\\DTOs\\LoginDto.cs",
+              "ToolTip": "C:\\Users\\ziadr\\Desktop\\Car Dealership Project\\FullStack\\Backend\\Cars.API\\Cars.BLL\\DTOs\\LoginDto.cs",
+              "RelativeToolTip": "Cars.BLL\\DTOs\\LoginDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-23T14:26:08.687Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "IAuthService.cs",
+              "DocumentMoniker": "C:\\Users\\ziadr\\Desktop\\Car Dealership Project\\FullStack\\Backend\\Cars.API\\Cars.BLL\\Interface\\IAuthService.cs",
+              "RelativeDocumentMoniker": "Cars.BLL\\Interface\\IAuthService.cs",
+              "ToolTip": "C:\\Users\\ziadr\\Desktop\\Car Dealership Project\\FullStack\\Backend\\Cars.API\\Cars.BLL\\Interface\\IAuthService.cs",
+              "RelativeToolTip": "Cars.BLL\\Interface\\IAuthService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAKAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-23T14:27:59.794Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "20250923143321_auth.cs",
+              "DocumentMoniker": "C:\\Users\\ziadr\\Desktop\\Car Dealership Project\\FullStack\\Backend\\Cars.API\\Cars.DAL\\Migrations\\20250923143321_auth.cs",
+              "RelativeDocumentMoniker": "Cars.DAL\\Migrations\\20250923143321_auth.cs",
+              "ToolTip": "C:\\Users\\ziadr\\Desktop\\Car Dealership Project\\FullStack\\Backend\\Cars.API\\Cars.DAL\\Migrations\\20250923143321_auth.cs",
+              "RelativeToolTip": "Cars.DAL\\Migrations\\20250923143321_auth.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-23T14:33:22.092Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "Mapping.cs",
+              "DocumentMoniker": "C:\\Users\\ziadr\\Desktop\\Car Dealership Project\\FullStack\\Backend\\Cars.API\\Cars.BLL\\MappingProfiles\\Mapping.cs",
+              "RelativeDocumentMoniker": "Cars.BLL\\MappingProfiles\\Mapping.cs",
+              "ToolTip": "C:\\Users\\ziadr\\Desktop\\Car Dealership Project\\FullStack\\Backend\\Cars.API\\Cars.BLL\\MappingProfiles\\Mapping.cs",
+              "RelativeToolTip": "Cars.BLL\\MappingProfiles\\Mapping.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABMAAAApAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-23T13:59:32.811Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
               "Title": "Car.cs",
               "DocumentMoniker": "C:\\Users\\ziadr\\Desktop\\Car Dealership Project\\FullStack\\Backend\\Cars.API\\Cars.DAL\\Models\\Car.cs",
               "RelativeDocumentMoniker": "Cars.DAL\\Models\\Car.cs",
               "ToolTip": "C:\\Users\\ziadr\\Desktop\\Car Dealership Project\\FullStack\\Backend\\Cars.API\\Cars.DAL\\Models\\Car.cs",
               "RelativeToolTip": "Cars.DAL\\Models\\Car.cs",
-              "ViewState": "AgIAAAYAAAAAAAAAAAAAAAoAAAAjAAAAAAAAAA==",
+              "ViewState": "AgIAAAMAAAAAAAAAAIBJwAoAAAAjAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-09-22T13:50:46.17Z",
-              "EditorCaption": ""
+              "WhenOpened": "2025-09-22T13:50:46.17Z"
             }
           ]
         }

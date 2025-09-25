@@ -14,7 +14,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("Cars.DAL")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+5c575793c82058be9c0235732d95b28ac3947de4")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+abe0525bee5b89b7999d0d91631cb2601cacd7b0")]
 [assembly: System.Reflection.AssemblyProductAttribute("Cars.DAL")]
 [assembly: System.Reflection.AssemblyTitleAttribute("Cars.DAL")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]
